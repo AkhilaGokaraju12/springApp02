@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+<bean id="lap1" class="com.vcube.SpringApp02.Laptop"
+scope="singleton">
+<property name="model" value="11 version"></property>
+<property name="brand" value="Hp"></property>
+<property name="price" value="45000.00"></property>
+</bean>
+<bean id="lap2" class="com.vcube.SpringApp02.Laptop"
+scope="prototype">
+<constructor-arg name="model" value="12 version"></constructor-arg >
+<constructor-arg  name="brand" value="DULL"></constructor-arg >
+<constructor-arg  name="price" value="50000.00"></constructor-arg >
+</bean>
+<bean id="lap3" class="com.vcube.SpringApp02.Laptop">
+<constructor-arg name="model" value="13 version"></constructor-arg >
+<constructor-arg  name="brand" value="mac "></constructor-arg >
+</bean>
+</beans>
